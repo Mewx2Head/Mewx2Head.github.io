@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:45+00:00",
+ "updated": "2026-11-29T14:11+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,14 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "IT-Connect",
+   "title": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
+   "link": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
+   "date": "2026-11-29T13:15:25+00:00",
+   "summary": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir. Le post Azure API Management : une faille exploitée a exposé des…",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "College Board confirms data breach after unauthorized password changes",
@@ -218,27 +226,11 @@
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "Black Friday TerraMaster : jusqu’à 30 % de remise sur les NAS et boîtiers de stockage sur Amazon",
-   "link": "https://www.it-connect.fr/bon-plan-terramaster-black-friday-2026/",
-   "date": "2026-11-26T17:08:59+00:00",
-   "summary": "Black Friday TerraMaster : jusqu'au 30 novembre, NAS et boîtiers de stockage jusqu'à -30 % sur Amazon.fr. Le NAS F2-425 passe à 255,99 € au lieu de 319,99 €. Le post Black Friday TerraMaster : jusqu’à 30 % de remise sur…",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "Rançongiciels : une menace qui s’intensifie (nouveau magazine Information sécurité)",
    "link": "https://www.lemagit.fr/actualites/366655557/Rancongiciels-une-menace-qui-sintensifie",
    "date": "2026-11-26T13:10:00+00:00",
    "summary": "Si la France peut apparaître relativement protégée de l’intensification de la menace, il serait malvenu de baisser la garde. Car la menace des ransomwares change, qualitativement, avec un raccourcissement de la fenêtre…",
-   "theme": true
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows",
-   "link": "https://www.it-connect.fr/windows-novembre-2026-echec-authentification-ntlm-proxy-sso/",
-   "date": "2026-11-26T05:17:49+00:00",
-   "summary": "Depuis les mises à jour Windows de novembre 2026, l'authentification NTLM peut échouer dans certains cas, notamment avec les proxys et certains SSO. Le post Signature NTLM : les mises à jour de novembre 2026 perturbent…",
    "theme": true
   },
   {
