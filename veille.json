@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:06+00:00",
+ "updated": "2026-11-30T16:50+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -10,19 +10,147 @@
  "errors": [],
  "items": [
   {
+   "source": "IT-Connect",
+   "title": "Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version",
+   "link": "https://www.it-connect.fr/roc-0-1-0-langage-fonctionnel-premiere-version/",
+   "date": "2026-11-30T16:27:00+00:00",
+   "summary": "Après huit ans de développement, le langage fonctionnel Roc sort sa version 0.1.0, avec un compilateur réécrit en Zig. Voici ce qu'il faut savoir. Le post Roc 0.1.0 : après huit ans de développement, ce langage…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+   "date": "2026-11-30T16:20:14+00:00",
+   "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
+   "link": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
+   "date": "2026-11-30T15:38:19+00:00",
+   "summary": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux promet…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "AI agents can cut security corners—and you wouldn’t even notice",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+   "date": "2026-11-30T15:01:11+00:00",
+   "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+   "date": "2026-11-30T13:08:08+00:00",
+   "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+   "date": "2026-11-30T12:39:54+00:00",
+   "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Com group leader gets 14.5 years for blackmailing young girls",
+   "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+   "date": "2026-11-30T11:24:10+00:00",
+   "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Content Supply Chain : ce que l’IA agentique promet de changer",
+   "link": "https://www.lemagit.fr/actualites/366655468/Content-Supply-Chain-ce-que-lIA-agentique-promet-de-changer",
+   "date": "2026-11-30T11:03:00+00:00",
+   "summary": "De la planification à la mesure, les éditeurs veulent confier à des agents une partie de la production marketing. Tour d’horizon, avant un déploiement qui n’en est qu’à ses débuts.",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain",
+   "link": "https://www.lemagit.fr/actualites/366655582/Comment-Arquus-prepare-le-deploiement-de-son-ERP-sur-un-cloud-souverain",
+   "date": "2026-11-30T10:14:00+00:00",
+   "summary": "L’industriel de la défense ne pouvait pas attendre S3NS et Bleu pour lancer son projet d’ERP hébergé dans un environnement SecNumCloud. Il a retenu S/4HANA et OVHcloud, avec le soutien de Sopra Steria, entre autres. Le…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "RuneScape dev discloses breach, warns players to change passwords",
+   "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+   "date": "2026-11-30T10:10:14+00:00",
+   "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "easyDNS data breach exposes customer personal info, AWS keys",
+   "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "date": "2026-11-30T08:53:56+00:00",
+   "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
+   "link": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
+   "date": "2026-11-30T07:44:14+00:00",
+   "summary": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent face…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
+   "link": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
+   "date": "2026-11-30T07:20:04+00:00",
+   "summary": "Une faille zero-day surnommée 4HTTP2SHELL permet d'exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l'essentiel. Le post 4HTTP2SHELL : une faille zero-day dans Cacti permet…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress",
+   "link": "https://www.it-connect.fr/wp-rocket-cve-2026-125812-faille-rce-exploitee/",
+   "date": "2026-11-30T06:27:00+00:00",
+   "summary": "CVE-2026-125812 : une faille critique dans WP Rocket permet d'exécuter du code PHP sans authentification. Elle est déjà exploitée, voici ce qu'il faut savoir. Le post WP Rocket : cette faille critique (CVE-2026-125812)…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
+   "link": "https://www.it-connect.fr/pcloud-pass-cyberattaque-gestionnaire-mots-de-passe/",
+   "date": "2026-11-30T06:02:58+00:00",
+   "summary": "pCloud confirme une cyberattaque contre pCloud Pass : des adresses e-mail exposées et des alertes de connexion suspectes, même avec la 2FA. Voici l'essentiel. Le post Le gestionnaire de mots de passe pCloud Pass victime…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "SAP envisage de se séparer de 9 % de ses employés",
+   "link": "https://www.lemagit.fr/dessin/SAP-envisage-de-se-separer-de-9-de-ses-employes",
+   "date": "2026-11-30T03:35:00+00:00",
+   "summary": "La raison invoquée est, sans surprise, l’IA. L’ingénierie produit devrait être particulièrement touchée. Plusieurs experts anticipent que l’IA détruira entre 5 % et 15 % des effectifs, y compris en dehors du secteur…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Windows Server 2028 mettra l’accent sur la résilience, l’IA et la sécurité",
+   "link": "https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite",
+   "date": "2026-11-30T02:30:00+00:00",
+   "summary": "Microsoft vient d’officialiser les préversions de son futur système pour serveurs. Parmi les premières améliorations notables, on note des fonctions de stockage et restauration plus riches, l’intégration d’Azure…",
+   "theme": true
+  },
+  {
    "source": "BleepingComputer",
    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
    "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
    "date": "2026-11-29T15:16:42+00:00",
    "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-   "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-   "date": "2026-11-29T14:20:29+00:00",
-   "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5…",
    "theme": false
   },
   {
@@ -34,51 +162,11 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "College Board confirms data breach after unauthorized password changes",
-   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-   "date": "2026-11-28T17:45:59+00:00",
-   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-   "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-   "date": "2026-11-28T15:32:49+00:00",
-   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-   "theme": false
-  },
-  {
    "source": "IT-Connect",
    "title": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
    "link": "https://www.it-connect.fr/blacknevas-ransomware-vmware-esxi-vcenter/",
    "date": "2026-11-27T19:45:50+00:00",
    "summary": "BlackNevas et The Gentlemen ont frappé des hyperviseurs VMware ESXi et Proxmox VE avec de simples identifiants volés ou stockés au mauvais endroit. Le post VMware ESXi et Proxmox VE : des ransomwares déployés avec des…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "pCloud confirms password manager hack after suspicious login alerts",
-   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-   "date": "2026-11-27T19:26:04+00:00",
-   "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "New Boston Scientific data breach exposes personal, medical info",
-   "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-   "date": "2026-11-27T18:57:42+00:00",
-   "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-   "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-   "date": "2026-11-27T17:06:13+00:00",
-   "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
    "theme": false
   },
   {
@@ -90,28 +178,12 @@
    "theme": true
   },
   {
-   "source": "BleepingComputer",
-   "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-   "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-   "date": "2026-11-27T15:09:40+00:00",
-   "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "Cloudera promet enfin une offre véritablement souveraine",
    "link": "https://www.lemagit.fr/actualites/366655443/Cloudera-promet-enfin-une-offre-veritablement-souveraine",
    "date": "2026-11-27T12:50:00+00:00",
    "summary": "Cloudera poursuit son opération de séduction auprès des entreprises européennes. Après son partenariat avec Mistral AI, voilà qu’il lance Cloudera for Digital Sovereignty.",
    "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft removes WSUS server role in Windows Server 2028",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-   "date": "2026-11-27T11:18:36+00:00",
-   "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-   "theme": true
   },
   {
    "source": "LeMagIT",
@@ -146,92 +218,52 @@
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "Danfoss, Mitel MiCollab, Juniper, Xen Orchestra : la CISA alerte sur 10 failles exploitées",
-   "link": "https://www.it-connect.fr/danfoss-mitel-juniper-xen-orchestra-10-failles-exploitees-cisa/",
-   "date": "2026-11-27T09:36:00+00:00",
-   "summary": "La CISA a ajouté 10 failles exploitées à son catalogue KEV : contrôleurs Danfoss, Mitel MiCollab, Juniper et Xen Orchestra. Voici les failles en question. Le post Danfoss, Mitel MiCollab, Juniper, Xen Orchestra : la…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-   "date": "2026-11-27T09:08:16+00:00",
-   "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-   "theme": true
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Le nouveau Clonezilla s’ouvre à ZFS et au clonage direct du RAID logiciel Linux",
-   "link": "https://www.it-connect.fr/clonezilla-live-3-3-5-3-zfs-mdraid/",
-   "date": "2026-11-27T08:55:00+00:00",
-   "summary": "Clonezilla Live 3.3.5-3 ajoute la prise en charge de ZFS, clone le RAID logiciel MDRAID de disque à disque et corrige des bugs risqués pour vos données. Le post Le nouveau Clonezilla s’ouvre à ZFS et au clonage direct…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Cyberhebdo du 27 novembre 2026 : une semaine d’une intensité sans précédent",
-   "link": "https://www.lemagit.fr/actualites/366655521/Cyberhebdo-du-27-novembre-2026-une-semaine-dune-intensite-sans-precedent",
-   "date": "2026-11-27T08:45:00+00:00",
-   "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "GLPI AI : découvrez comment l’IA peut aider vos techniciens au quotidien",
-   "link": "https://www.it-connect.fr/tuto-glpi-ai/",
-   "date": "2026-11-27T08:31:20+00:00",
-   "summary": "Tutoriel GLPI AI : installez le plugin, choisissez votre fournisseur d'IA, résumez vos tickets et branchez un client IA sur GLPI via le protocole MCP. Le post GLPI AI : découvrez comment l’IA peut aider vos techniciens…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Black Friday 2026 : Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€",
-   "link": "https://www.it-connect.fr/bon-plan-les-licences-office-2021-et-windows-11-en-promotion/",
-   "date": "2026-11-27T08:30:31+00:00",
-   "summary": "Pour le Black Friday 2026, notre partenaire GoDeal24 propose une nouvelle salve de promotions sur les licences de produits Microsoft (Windows, Office, etc.) et d'autres logiciels. Le post Black Friday 2026 : Office 2024…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Agents d’IA : 5 étapes clefs pour automatiser un processus de bout en bout",
-   "link": "https://www.lemagit.fr/conseil/Agents-dIA-5-etapes-clefs-pour-automatiser-un-processus-de-bout-en-bout",
-   "date": "2026-11-27T08:29:00+00:00",
-   "summary": "Le nombre d’agents déployés est devenu l’indicateur préféré des comités de direction. C’est sans doute le plus trompeur. Une entreprise qui compte deux cents agents et aucun processus transformé de bout en bout n’a pas…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "GLPI 12 : voici les nouveautés de cette nouvelle version majeure",
-   "link": "https://www.it-connect.fr/glpi-12-nouveautes/",
-   "date": "2026-11-27T08:00:00+00:00",
-   "summary": "GLPI 12 refond la base de connaissances, contrôle les sessions et crée des OLA par groupe. Voici nos tests et les points à vérifier avant de migrer. Le post GLPI 12 : voici les nouveautés de cette nouvelle version…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Jules choisit une passerelle de sécurité souveraine pour ses magasins",
-   "link": "https://www.lemagit.fr/etude/Jules-opte-pour-une-passerelle-de-securite-souveraine-pour-ses-magasins",
-   "date": "2026-11-27T07:58:00+00:00",
-   "summary": "Victime d’une cyberattaque en 2022, l’enseigne de prêt-à-porter masculin a renforcé ses mesures de sécurité, mais s’est heurtée au manque de réactivité de son fournisseur de Gateway américain. Son RSO s’est tourné vers…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Drupal : après Fail2Install, une nouvelle faille critique déjà exploitée (CVE-2026-136716)",
-   "link": "https://www.it-connect.fr/drupal-fail2install-cve-2026-136716-faille-exploitee/",
-   "date": "2026-11-27T07:52:44+00:00",
-   "summary": "Une semaine après Fail2Install, Drupal a corrigé la CVE-2026-136716, une faille critique de son installeur déjà exploitée. Voici ce qu'il faut savoir. Le post Drupal : après Fail2Install, une nouvelle faille critique…",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "Rançongiciels : une menace qui s’intensifie (nouveau magazine Information sécurité)",
    "link": "https://www.lemagit.fr/actualites/366655557/Rancongiciels-une-menace-qui-sintensifie",
    "date": "2026-11-26T13:10:00+00:00",
    "summary": "Si la France peut apparaître relativement protégée de l’intensification de la menace, il serait malvenu de baisser la garde. Car la menace des ransomwares change, qualitativement, avec un raccourcissement de la fenêtre…",
    "theme": true
+  },
+  {
+   "source": "CERT-FR",
+   "title": "Vulnérabilité dans Drupal (26 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
+   "date": "2026-11-26T00:00:00+00:00",
+   "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité. Drupal indique que la vulnérabilité CVE-2026-136716 est activement exploitée.",
+   "theme": false
+  },
+  {
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans les produits Tenable (26 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1625/",
+   "date": "2026-11-26T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Tenable. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une injection SQL (SQLi) et un…",
+   "theme": false
+  },
+  {
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans les produits NetApp (26 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1626/",
+   "date": "2026-11-26T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits NetApp. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et…",
+   "theme": false
+  },
+  {
+   "source": "CERT-FR",
+   "title": "Vulnérabilité dans Mattermost Server (26 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/",
+   "date": "2026-11-26T00:00:00+00:00",
+   "summary": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "theme": false
+  },
+  {
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans GitLab (26 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/",
+   "date": "2026-11-26T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la…",
+   "theme": false
   },
   {
    "source": "Zataz",
@@ -279,46 +311,6 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1620/",
    "date": "2026-11-25T00:00:00+00:00",
    "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
-   "date": "2026-11-25T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un…",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Vulnérabilité dans les produits Schneider Electric (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/",
-   "date": "2026-11-25T00:00:00+00:00",
-   "summary": "Une vulnérabilité a été découverte dans les produits Schneider Electric. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans Symfony (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1619/",
-   "date": "2026-11-25T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Symfony. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un…",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Vulnérabilité dans Palo Alto Networks PAN-OS (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1621/",
-   "date": "2026-11-25T00:00:00+00:00",
-   "summary": "Une vulnérabilité a été découverte dans Palo Alto Networks PAN-OS. Elle permet à un attaquant de provoquer une élévation de privilèges. Palo Alto Networks indique que la vulnérabilité CVE-2026-43600 est activement…",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
-   "date": "2026-11-24T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
    "theme": false
   },
   {
