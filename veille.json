@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:50+00:00",
+ "updated": "2026-12-01T07:43+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,118 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+   "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+   "date": "2026-12-01T07:00:00+00:00",
+   "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets",
+   "link": "https://www.it-connect.fr/react2keys-react2shell-vol-secrets/",
+   "date": "2026-12-01T05:57:43+00:00",
+   "summary": "La campagne React2Keys exploite la faille React2Shell dans Next.js : plus de 50 000 clés cloud, d'IA et de bases de données volées. Voici l'essentiel à savoir. Le post React2Keys : une campagne automatisée exploite…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+   "date": "2026-11-30T23:16:29+00:00",
+   "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Turnitin confirms student data exposed in education platform breach",
+   "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+   "date": "2026-11-30T21:26:26+00:00",
+   "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+   "date": "2026-11-30T20:18:59+00:00",
+   "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Datacenters IA en France : The Shift Project alerte sur le manque d’électricité",
+   "link": "https://www.lemagit.fr/actualites/366655477/Datacenters-IA-en-France-The-Shift-Project-alerte-sur-le-manque-delectricite",
+   "date": "2026-11-30T20:00:00+00:00",
+   "summary": "Les projets de datacenters pour l’IA déferlent sur le territoire français, avec à la clé des réservations de puissance électrique qui finissent par concurrencer d’autres projets de décarbonation industrielle, prévient…",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
+   "link": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/",
+   "date": "2026-11-30T19:43:35+00:00",
+   "summary": "Un pirate informatique vend des accès Fortinet et revendique plusieurs intrusions, dont deux entreprises françaises.",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Cyberattaque en Tchéquie : trois services publics suspendus",
+   "link": "https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/",
+   "date": "2026-11-30T19:07:09+00:00",
+   "summary": "Cyberattaque : trois services publics suspendus et une mystérieuse revendication signée Gothic Panda.",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "CHU de Bordeaux : le pirate diffuse les données volées",
+   "link": "https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/",
+   "date": "2026-11-30T18:39:56+00:00",
+   "summary": "ScarlettGroup annonce la divulgation des données dérobées au CHU de Bordeaux. Le pirate revendique près de quatre millions de fiches patients et conteste le bilan officiel. La cyberattaque contre le Centre hospitalier…",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Cyberattaque à la DSAC, fuite de données de paiement",
+   "link": "https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/",
+   "date": "2026-11-30T18:20:08+00:00",
+   "summary": "Cyberattaque du portail DSAC en novembre 2026. Des données d’usagers, de commandes et de cartes partielles ont fuité.",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Alabama, le portail des retraites coupé par précaution",
+   "link": "https://www.zataz.com/alabama-le-portail-des-retraites-coupe-par-precaution/",
+   "date": "2026-11-30T18:00:12+00:00",
+   "summary": "Après une tentative de cyberattaque, le régime de retraite suspend son portail et alerte ses affiliés.",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Identité numérique : l’atelier ZATAZ avec 3 600 élèves",
+   "link": "https://www.zataz.com/identite-numerique-latelier-zataz-avec-3-600-eleves/",
+   "date": "2026-11-30T17:39:36+00:00",
+   "summary": "Un cadeau dans un jeu vidéo, une vidéo virale, un compte piraté. Avec plus de 3 600 élèves, ZATAZ a travaillé sur les décisions qui changent la suite. Du 14 septembre au 27 novembre 2026, j’ai rencontré un peu plus de 3…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Purgatorius : une application open source pour faire le ménage dans votre boîte Gmail",
+   "link": "https://www.it-connect.fr/purgatorius-nettoyer-gmail-open-source/",
+   "date": "2026-11-30T17:00:00+00:00",
+   "summary": "Purgatorius, une application open source gratuite, affiche votre boîte Gmail en carte interactive pour repérer et supprimer ce qui occupe le plus de place. Le post Purgatorius : une application open source pour faire le…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Ransomware : un affidé Rhysida s'est également mis à l'IA",
+   "link": "https://www.lemagit.fr/actualites/366655545/Ransomware-un-affide-Rhysida-sest-egalement-mis-a-lIA",
+   "date": "2026-11-30T16:53:00+00:00",
+   "summary": "Le nombre d'enseignes de rançongiciels dont des affidés utilisent l'IA pour conduire leurs attaques continue de progresser. La liste vient de s'allonger avec Rhysida.",
+   "theme": true
+  },
   {
    "source": "IT-Connect",
    "title": "Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version",
@@ -50,19 +162,19 @@
    "theme": false
   },
   {
+   "source": "LeMagIT",
+   "title": "Quand la cyberattaque commence dans les systèmes industriels",
+   "link": "https://www.lemagit.fr/actualites/366655567/Quand-la-cyberattaque-commence-dans-les-systemes-industriels",
+   "date": "2026-11-30T12:40:00+00:00",
+   "summary": "Un cybercriminel associé à l’enseigne de ransomware Booba Project a commencé par s’infiltrer dans le réseau de contrôle de l’eau d’une ville, avant de remonter à ses systèmes d’information.",
+   "theme": true
+  },
+  {
    "source": "BleepingComputer",
    "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
    "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
    "date": "2026-11-30T12:39:54+00:00",
    "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Com group leader gets 14.5 years for blackmailing young girls",
-   "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-   "date": "2026-11-30T11:24:10+00:00",
-   "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
    "theme": false
   },
   {
@@ -79,22 +191,6 @@
    "link": "https://www.lemagit.fr/actualites/366655582/Comment-Arquus-prepare-le-deploiement-de-son-ERP-sur-un-cloud-souverain",
    "date": "2026-11-30T10:14:00+00:00",
    "summary": "L’industriel de la défense ne pouvait pas attendre S3NS et Bleu pour lancer son projet d’ERP hébergé dans un environnement SecNumCloud. Il a retenu S/4HANA et OVHcloud, avec le soutien de Sopra Steria, entre autres. Le…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "RuneScape dev discloses breach, warns players to change passwords",
-   "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-   "date": "2026-11-30T10:10:14+00:00",
-   "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "easyDNS data breach exposes customer personal info, AWS keys",
-   "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-   "date": "2026-11-30T08:53:56+00:00",
-   "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
    "theme": false
   },
   {
@@ -146,30 +242,6 @@
    "theme": true
   },
   {
-   "source": "BleepingComputer",
-   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-   "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-   "date": "2026-11-29T15:16:42+00:00",
-   "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
-   "link": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
-   "date": "2026-11-29T13:15:25+00:00",
-   "summary": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir. Le post Azure API Management : une faille exploitée a exposé des…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
-   "link": "https://www.it-connect.fr/blacknevas-ransomware-vmware-esxi-vcenter/",
-   "date": "2026-11-27T19:45:50+00:00",
-   "summary": "BlackNevas et The Gentlemen ont frappé des hyperviseurs VMware ESXi et Proxmox VE avec de simples identifiants volés ou stockés au mauvais endroit. Le post VMware ESXi et Proxmox VE : des ransomwares déployés avec des…",
-   "theme": false
-  },
-  {
    "source": "IT-Connect",
    "title": "Windows Server 2025 : Microsoft corrige en urgence un bug d’écran bleu lié à la mise à jour de novembre",
    "link": "https://www.it-connect.fr/windows-server-2025-kb5138318-hotpatch-ecran-bleu/",
@@ -207,14 +279,6 @@
    "link": "https://www.lemagit.fr/actualites/366655506/Artex-le-DIVD-donne-un-apercu-precieux-de-ce-a-quoi-sattendre",
    "date": "2026-11-27T10:06:00+00:00",
    "summary": "L’ère des cyberattaques organisées par des frameworks offensifs agentiques dopés à l’IA s’est ouverte. L’institut danois de divulgation des vulnérabilités semble en avoir fait l’expérience. Il la partage.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "SAP envisage de se séparer de 9 % de ses employés",
-   "link": "https://www.lemagit.fr/actualites/366655442/SAP-envisage-de-se-separer-de-9-de-ses-employes",
-   "date": "2026-11-27T09:52:00+00:00",
-   "summary": "La raison invoquée est, sans surprise, l’IA. L’ingénierie produit devrait être particulièrement touchée. Plusieurs experts anticipent que l’IA détruira entre 5 % et 15 % des effectifs, y compris en dehors du secteur…",
    "theme": false
   },
   {
@@ -282,14 +346,6 @@
    "theme": false
   },
   {
-   "source": "Zataz",
-   "title": "CHU de Bordeaux et SIG Sauer ciblés par ScarlettGroup",
-   "link": "https://www.zataz.com/chu-de-bordeaux-et-sig-sauer-cibles-par-scarlettgroup/",
-   "date": "2026-11-25T07:40:26+00:00",
-   "summary": "Le CHU de Bordeaux confirme une intrusion. ScarlettGroup menace de publier des données et revendique aussi SIG Sauer.",
-   "theme": false
-  },
-  {
    "source": "CERT-FR",
    "title": "Recommandations de sécurisation des liaisons inter-sites (25 novembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/dur/CERTFR-2026-DUR-001/",
@@ -311,46 +367,6 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1620/",
    "date": "2026-11-25T00:00:00+00:00",
    "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Courtiers en or piratés, dix personnes mises en examen",
-   "link": "https://www.zataz.com/courtiers-en-or-pirates-dix-personnes-mises-en-examen/",
-   "date": "2026-11-23T12:05:22+00:00",
-   "summary": "Trois courtiers en métaux précieux piratés, des clients ciblés par de faux policiers et dix personnes mises en examen.",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "L’aquaponey, un drôle de cadeau de Noël qui fait réfléchir !",
-   "link": "https://www.zataz.com/laquaponey-un-drole-de-cadeau-de-noel-qui-fait-reflechir/",
-   "date": "2026-11-23T11:53:31+00:00",
-   "summary": "Un poney sous le sapin pour comprendre comment les algorithmes et l’IA donnent du crédit aux fausses informations.",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Cyberespionnage en Bulgarie, 62 millions de pages volées",
-   "link": "https://www.zataz.com/cyberespionnage-en-bulgarie-62-millions-de-pages-volees/",
-   "date": "2026-11-23T10:59:22+00:00",
-   "summary": "La Bulgarie révèle cinq ans de cyberespionnage et le vol d’au moins 62 millions de pages.",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Cleverbridge confirme un vol de données bancaires",
-   "link": "https://www.zataz.com/cleverbridge-confirme-un-vol-de-donnees-bancaires/",
-   "date": "2026-11-23T10:51:12+00:00",
-   "summary": "Cleverbridge confirme un vol de données de cartes bancaires. Une notification détaille les numéros, dates et CVV.",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "BlackHat Sector : une IA offensive à louer pour 500 €",
-   "link": "https://www.zataz.com/blackhat-sector-une-ia-offensive-a-louer-pour-500-e/",
-   "date": "2026-11-23T10:29:10+00:00",
-   "summary": "BlackHat Sector commercialise une IA offensive après des cyberattaques revendiquées contre des sociétés françaises.",
    "theme": false
   }
  ]
