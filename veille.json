@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:43+00:00",
+ "updated": "2026-12-02T08:56+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -11,50 +11,218 @@
  "items": [
   {
    "source": "BleepingComputer",
-   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-   "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-   "date": "2026-12-01T07:00:00+00:00",
-   "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the…",
+   "title": "Google upgrades Android security and scam protection features",
+   "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+   "date": "2026-12-02T08:54:02+00:00",
+   "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
    "theme": false
   },
   {
    "source": "IT-Connect",
-   "title": "React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets",
-   "link": "https://www.it-connect.fr/react2keys-react2shell-vol-secrets/",
-   "date": "2026-12-01T05:57:43+00:00",
-   "summary": "La campagne React2Keys exploite la faille React2Shell dans Next.js : plus de 50 000 clés cloud, d'IA et de bases de données volées. Voici l'essentiel à savoir. Le post React2Keys : une campagne automatisée exploite…",
+   "title": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
+   "link": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
+   "date": "2026-12-02T08:54:00+00:00",
+   "summary": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post Fuite de données ARTE : 577 000 adresses e-mail exposées,…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Sync-in 2.7 : l’envoi par blocs règle le problème des gros fichiers derrière un reverse proxy ou Cloudflare",
+   "link": "https://www.it-connect.fr/sync-in-2-7-envoi-par-blocs/",
+   "date": "2026-12-02T08:23:20+00:00",
+   "summary": "Sync-in 2.7 découpe les gros fichiers en blocs pour passer sous la limite des reverse proxy et de Cloudflare, et corrige trois failles : voici l'essentiel. Le post Sync-in 2.7 : l’envoi par blocs règle le problème des…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés",
+   "link": "https://www.it-connect.fr/wapt-2-7-nouveautes-rbac-entra-id-proxycache/",
+   "date": "2026-12-02T08:00:00+00:00",
+   "summary": "Tranquil IT a publié WAPT 2.7 : console revue, rôles RBAC, connexion Entra ID et ProxyCache. Voici l'essentiel à savoir à propos de ces nouveautés. Le post WAPT 2.7 : du ProxyCache à la prise en charge du RBAC,…",
+   "theme": true
+  },
+  {
+   "source": "IT-Connect",
+   "title": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
+   "link": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/",
+   "date": "2026-12-02T06:38:39+00:00",
+   "summary": "NFS2ROOT (CVE-2026-99362) : une faille dans le serveur NFS du noyau Linux permet de devenir root à distance, sans authentification. Voici ce qu'il faut savoir. Le post NFS2ROOT (CVE-2026-99362) : cette faille du noyau…",
    "theme": false
   },
   {
    "source": "BleepingComputer",
-   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-   "date": "2026-11-30T23:16:29+00:00",
-   "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Turnitin confirms student data exposed in education platform breach",
-   "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-   "date": "2026-11-30T21:26:26+00:00",
-   "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-   "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-   "date": "2026-11-30T20:18:59+00:00",
-   "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "date": "2026-12-01T21:59:05+00:00",
+   "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
    "theme": false
   },
   {
    "source": "LeMagIT",
-   "title": "Datacenters IA en France : The Shift Project alerte sur le manque d’électricité",
-   "link": "https://www.lemagit.fr/actualites/366655477/Datacenters-IA-en-France-The-Shift-Project-alerte-sur-le-manque-delectricite",
-   "date": "2026-11-30T20:00:00+00:00",
-   "summary": "Les projets de datacenters pour l’IA déferlent sur le territoire français, avec à la clé des réservations de puissance électrique qui finissent par concurrencer d’autres projets de décarbonation industrielle, prévient…",
+   "title": "Processeurs : comment l’Epyc 9006 bat tous les records de densité de calcul",
+   "link": "https://www.lemagit.fr/actualites/366655607/Processeurs-comment-lEpyc-9006-bat-tous-les-records-de-densite-de-calcul",
+   "date": "2026-12-01T21:23:00+00:00",
+   "summary": "Même s’ils existent avec deux versions des cœurs de calcul, les derniers processeurs d’AMD se veulent dans tous les cas conçus à la fois pour la performance et la consommation limitée de l’énergie. Cette prouesse tient…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "AWS lance Amplify pour passer du code à l'application en moins d'une minute",
+   "link": "https://www.lemagit.fr/actualites/366655481/AWS-lance-Amplify-pour-passer-du-code-a-lapplication-en-moins-dune-minute",
+   "date": "2026-12-01T21:19:00+00:00",
+   "summary": "Destiné aux développeurs en herbe qui programment désormais de véritables applications grâce à l’IA, ce service automatise la transformation d’un code en application disponible sur Internet, sans rien avoir à configurer.",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+   "date": "2026-12-01T20:35:25+00:00",
+   "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "UK probes suspected AI-powered cyberattack on pensions department",
+   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "date": "2026-12-01T19:59:41+00:00",
+   "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72 GPU en orbite en 2027",
+   "link": "https://www.it-connect.fr/kyber-galaxy-nvidia-spacex-data-center-orbite/",
+   "date": "2026-12-01T19:56:00+00:00",
+   "summary": "Nvidia a dévoilé Kyber Galaxy, un rack Vera Rubin NVL72 conçu avec SpaceX pour des data centers en orbite alimentés au solaire. Un projet fou. Le post Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Google fait marche arrière : votre historique ne servira plus forcément à entraîner son IA",
+   "link": "https://www.it-connect.fr/google-historique-recherche-entrainement-ia/",
+   "date": "2026-12-01T18:56:52+00:00",
+   "summary": "Google va permettre de garder l'historique des services de recherche tout en refusant que votre activité serve à entraîner son IA. Voici ce qu'il faut savoir. Le post Google fait marche arrière : votre historique ne…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "AppControl 2.0 : j’ai testé la nouvelle version du remplaçant du Gestionnaire des tâches de Windows",
+   "link": "https://www.it-connect.fr/appcontrol-2-0-test-nouveautes/",
+   "date": "2026-12-01T18:29:03+00:00",
+   "summary": "AppControl 2.0 est disponible : surveillance réseau gratuite, éditions Pro et Pro+, fonction Connect. Je vous présente les nouveautés dans cette vidéo. Le post AppControl 2.0 : j’ai testé la nouvelle version du…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "date": "2026-12-01T18:07:57+00:00",
+   "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+   "date": "2026-12-01T17:50:15+00:00",
+   "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+   "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+   "date": "2026-12-01T16:10:33+00:00",
+   "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Hetzner Inference API : des modèles d’IA open-weight hébergés en Europe, facturés au token",
+   "link": "https://www.it-connect.fr/hetzner-inference-api-ia-europe/",
+   "date": "2026-12-01T15:18:00+00:00",
+   "summary": "Hetzner lance son Inference API : des modèles open-weight comme GLM 5.3, hébergés en Europe, compatibles OpenAI et facturés au token. Voici l'essentiel. Le post Hetzner Inference API : des modèles d’IA open-weight…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Why the Service Desk Must Rethink Identity Verification",
+   "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+   "date": "2026-12-01T15:01:11+00:00",
+   "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic",
+   "link": "https://www.it-connect.fr/tor-browser-faille-adresse-ip-cve-2026-92027/",
+   "date": "2026-12-01T14:40:24+00:00",
+   "summary": "Deux failles enchaînées dans Tor Browser permettaient à un site piégé de révéler votre adresse IP en un seul clic. Voici l'essentiel à retenir. Le post Tor Browser : deux failles enchaînées pouvaient révéler votre…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Fin du SMS et des questions secrètes dans Entra ID : comment préparer le SSPR avant 2027 ?",
+   "link": "https://www.it-connect.fr/entra-id-fin-sms-questions-securite-sspr/",
+   "date": "2026-12-01T13:40:02+00:00",
+   "summary": "Microsoft retire le SMS et les questions de sécurité d'Entra ID en 2027, et une passkey ne suffit pas pour le SSPR. Voici comment préparer vos utilisateurs. Le post Fin du SMS et des questions secrètes dans Entra ID :…",
+   "theme": true
+  },
+  {
+   "source": "LeMagIT",
+   "title": "API : WSO2 devient Choreo Labs et se concentre sur l’IA agentique",
+   "link": "https://www.lemagit.fr/actualites/366655606/API-WSO2-devient-Choreo-Labs-et-se-concentre-sur-lIA-agentique",
+   "date": "2026-12-01T12:08:00+00:00",
+   "summary": "Si l’éditeur d’origine sri lankaise change de nom, c’est pour mieux signifier la révision de sa stratégie commerciale et le développement de ses capacités d’IA. Reste que tous les spécialistes de la gestion d’API sont…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+   "date": "2026-12-01T11:56:28+00:00",
+   "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+   "theme": true
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Le cloud privé de Free Pro obtient la qualification SecNumCloud 3.2",
+   "link": "https://www.lemagit.fr/actualites/366655431/Le-cloud-prive-de-Free-Pro-obtient-la-qualification-SecNumCloud-32",
+   "date": "2026-12-01T11:46:00+00:00",
+   "summary": "La filiale B2B d’iliad décroche le visa de l’ANSSI pour Dedicated Secure Cloud. Elle vise notamment les administrations, la santé et les grandes entreprises.",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "RPA ou agent IA ? Quelle technologie choisir pour automatiser quelle tâche ?",
+   "link": "https://www.lemagit.fr/conseil/RPA-ou-agent-IA-Quelle-technologie-choisir-pour-automatiser-quelle-tache",
+   "date": "2026-12-01T11:03:00+00:00",
+   "summary": "La plupart des processus n’ont pas besoin d’un système qui décide seul de sa prochaine action. Ils ont besoin d’un enchaînement fiable, auditable et bon marché, avance le Responsable Centre de Compétences RPA/IA…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Des pirates auraient modifié du code source SAP : que faire pour se protéger ?",
+   "link": "https://www.lemagit.fr/actualites/366655548/Des-pirates-auraient-modifie-du-code-source-SAP-que-faire-pour-se-proteger",
+   "date": "2026-12-01T09:28:00+00:00",
+   "summary": "Des attaquants auraient réussi à accéder à l’environnement GitHub de SAP. Le spécialiste de la cybersécurité Onapsis collabore avec l’éditeur et détaille les précautions à prendre côté clients.",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "La vague de l’AI agentique offensive s’étend",
+   "link": "https://www.lemagit.fr/actualites/366655605/La-vague-de-lAI-agentique-offensive-setend",
+   "date": "2026-12-01T05:51:00+00:00",
+   "summary": "Apparue en Asie courant septembre, la vague de cyberattaques impliquant des frameworks offensifs agentiques comme Artex s’étend inexorablement. Mais la situation n’est pas désespérée.",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Dépenses IT en Europe : Gartner prédit un léger affaiblissement de la croissance en 2027",
+   "link": "https://www.lemagit.fr/actualites/366655632/Depenses-IT-en-Europe-Gartner-predit-un-leger-affaiblissement-de-la-croissance-en-2027",
+   "date": "2026-12-01T02:00:00+00:00",
+   "summary": "Le cabinet d’analystes IT s’attend à ce que les dépenses IT en Europe atteignent 1 570 milliards de dollars en 2027 grâce aux data centers et l’IA. La croissance anticipée est toutefois plus faible qu’en 2026 alors que…",
    "theme": false
   },
   {
@@ -106,60 +274,12 @@
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "Purgatorius : une application open source pour faire le ménage dans votre boîte Gmail",
-   "link": "https://www.it-connect.fr/purgatorius-nettoyer-gmail-open-source/",
-   "date": "2026-11-30T17:00:00+00:00",
-   "summary": "Purgatorius, une application open source gratuite, affiche votre boîte Gmail en carte interactive pour repérer et supprimer ce qui occupe le plus de place. Le post Purgatorius : une application open source pour faire le…",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
-   "title": "Ransomware : un affidé Rhysida s'est également mis à l'IA",
+   "title": "Ransomware : un affidé Rhysida s’est également mis à l’IA",
    "link": "https://www.lemagit.fr/actualites/366655545/Ransomware-un-affide-Rhysida-sest-egalement-mis-a-lIA",
    "date": "2026-11-30T16:53:00+00:00",
-   "summary": "Le nombre d'enseignes de rançongiciels dont des affidés utilisent l'IA pour conduire leurs attaques continue de progresser. La liste vient de s'allonger avec Rhysida.",
+   "summary": "Le nombre d’enseignes de rançongiciels, dont des affidés utilisent l’IA pour conduire leurs attaques, continue de progresser. La liste vient de s’allonger avec Rhysida.",
    "theme": true
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version",
-   "link": "https://www.it-connect.fr/roc-0-1-0-langage-fonctionnel-premiere-version/",
-   "date": "2026-11-30T16:27:00+00:00",
-   "summary": "Après huit ans de développement, le langage fonctionnel Roc sort sa version 0.1.0, avec un compilateur réécrit en Zig. Voici ce qu'il faut savoir. Le post Roc 0.1.0 : après huit ans de développement, ce langage…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-   "date": "2026-11-30T16:20:14+00:00",
-   "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
-   "link": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
-   "date": "2026-11-30T15:38:19+00:00",
-   "summary": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux promet…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "AI agents can cut security corners—and you wouldn’t even notice",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-   "date": "2026-11-30T15:01:11+00:00",
-   "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-   "date": "2026-11-30T13:08:08+00:00",
-   "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-   "theme": false
   },
   {
    "source": "LeMagIT",
@@ -170,70 +290,6 @@
    "theme": true
   },
   {
-   "source": "BleepingComputer",
-   "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-   "date": "2026-11-30T12:39:54+00:00",
-   "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Content Supply Chain : ce que l’IA agentique promet de changer",
-   "link": "https://www.lemagit.fr/actualites/366655468/Content-Supply-Chain-ce-que-lIA-agentique-promet-de-changer",
-   "date": "2026-11-30T11:03:00+00:00",
-   "summary": "De la planification à la mesure, les éditeurs veulent confier à des agents une partie de la production marketing. Tour d’horizon, avant un déploiement qui n’en est qu’à ses débuts.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Comment Arquus prépare le déploiement de son ERP sur un cloud souverain",
-   "link": "https://www.lemagit.fr/actualites/366655582/Comment-Arquus-prepare-le-deploiement-de-son-ERP-sur-un-cloud-souverain",
-   "date": "2026-11-30T10:14:00+00:00",
-   "summary": "L’industriel de la défense ne pouvait pas attendre S3NS et Bleu pour lancer son projet d’ERP hébergé dans un environnement SecNumCloud. Il a retenu S/4HANA et OVHcloud, avec le soutien de Sopra Steria, entre autres. Le…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
-   "link": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
-   "date": "2026-11-30T07:44:14+00:00",
-   "summary": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent face…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
-   "link": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
-   "date": "2026-11-30T07:20:04+00:00",
-   "summary": "Une faille zero-day surnommée 4HTTP2SHELL permet d'exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l'essentiel. Le post 4HTTP2SHELL : une faille zero-day dans Cacti permet…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress",
-   "link": "https://www.it-connect.fr/wp-rocket-cve-2026-125812-faille-rce-exploitee/",
-   "date": "2026-11-30T06:27:00+00:00",
-   "summary": "CVE-2026-125812 : une faille critique dans WP Rocket permet d'exécuter du code PHP sans authentification. Elle est déjà exploitée, voici ce qu'il faut savoir. Le post WP Rocket : cette faille critique (CVE-2026-125812)…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
-   "link": "https://www.it-connect.fr/pcloud-pass-cyberattaque-gestionnaire-mots-de-passe/",
-   "date": "2026-11-30T06:02:58+00:00",
-   "summary": "pCloud confirme une cyberattaque contre pCloud Pass : des adresses e-mail exposées et des alertes de connexion suspectes, même avec la 2FA. Voici l'essentiel. Le post Le gestionnaire de mots de passe pCloud Pass victime…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "SAP envisage de se séparer de 9 % de ses employés",
-   "link": "https://www.lemagit.fr/dessin/SAP-envisage-de-se-separer-de-9-de-ses-employes",
-   "date": "2026-11-30T03:35:00+00:00",
-   "summary": "La raison invoquée est, sans surprise, l’IA. L’ingénierie produit devrait être particulièrement touchée. Plusieurs experts anticipent que l’IA détruira entre 5 % et 15 % des effectifs, y compris en dehors du secteur…",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "Windows Server 2028 mettra l’accent sur la résilience, l’IA et la sécurité",
    "link": "https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite",
@@ -242,52 +298,28 @@
    "theme": true
   },
   {
-   "source": "IT-Connect",
-   "title": "Windows Server 2025 : Microsoft corrige en urgence un bug d’écran bleu lié à la mise à jour de novembre",
-   "link": "https://www.it-connect.fr/windows-server-2025-kb5138318-hotpatch-ecran-bleu/",
-   "date": "2026-11-27T16:38:46+00:00",
-   "summary": "KB5138318 : Microsoft a corrigé en urgence les écrans bleus de la mort (erreur 0x139) causés par le hotpatch de novembre 2026 sur Windows Server 2025. Le post Windows Server 2025 : Microsoft corrige en urgence un bug…",
-   "theme": true
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Cloudera promet enfin une offre véritablement souveraine",
-   "link": "https://www.lemagit.fr/actualites/366655443/Cloudera-promet-enfin-une-offre-veritablement-souveraine",
-   "date": "2026-11-27T12:50:00+00:00",
-   "summary": "Cloudera poursuit son opération de séduction auprès des entreprises européennes. Après son partenariat avec Mistral AI, voilà qu’il lance Cloudera for Digital Sovereignty.",
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
+   "date": "2026-11-27T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité…",
    "theme": false
   },
   {
-   "source": "LeMagIT",
-   "title": "Stockage : Nvidia et Kioxia étendent la mémoire des GPU avec des SSD",
-   "link": "https://www.lemagit.fr/actualites/366655464/Stockage-Nvidia-et-Kioxia-etendent-la-memoire-des-GPU-avec-des-SSD",
-   "date": "2026-11-27T11:02:00+00:00",
-   "summary": "Une première implémentation de l’architecture Storage-Next basée sur la bibliothèque SCADA de Nvidia a permis d’étendre la mémoire adressable d’un GPU à 30 To, via quatre SSD. Le bénéfice est de charger 128 fois plus…",
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
+   "date": "2026-11-27T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une…",
    "theme": false
   },
   {
-   "source": "LeMagIT",
-   "title": "CADA Act : entre adaptation et influence, le double discours des acteurs américains",
-   "link": "https://www.lemagit.fr/actualites/366655507/CADA-Act-entre-adaptation-et-influence-le-double-discours-des-acteurs-americains",
-   "date": "2026-11-27T10:59:00+00:00",
-   "summary": "Le CADA Act gêne les fournisseurs cloud qui prétendent à la commande publique. Malgré leurs efforts pour offrir davantage de contrôles locaux aux clients européens, le brouillon du texte fait la part belle aux…",
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans le noyau Linux de Debian (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1638/",
+   "date": "2026-11-27T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à…",
    "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Artex : le DIVD donne un aperçu précieux de ce à quoi s’attendre",
-   "link": "https://www.lemagit.fr/actualites/366655506/Artex-le-DIVD-donne-un-apercu-precieux-de-ce-a-quoi-sattendre",
-   "date": "2026-11-27T10:06:00+00:00",
-   "summary": "L’ère des cyberattaques organisées par des frameworks offensifs agentiques dopés à l’IA s’est ouverte. L’institut danois de divulgation des vulnérabilités semble en avoir fait l’expérience. Il la partage.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Rançongiciels : une menace qui s’intensifie (nouveau magazine Information sécurité)",
-   "link": "https://www.lemagit.fr/actualites/366655557/Rancongiciels-une-menace-qui-sintensifie",
-   "date": "2026-11-26T13:10:00+00:00",
-   "summary": "Si la France peut apparaître relativement protégée de l’intensification de la menace, il serait malvenu de baisser la garde. Car la menace des ransomwares change, qualitativement, avec un raccourcissement de la fenêtre…",
-   "theme": true
   },
   {
    "source": "CERT-FR",
@@ -343,30 +375,6 @@
    "link": "https://www.zataz.com/faux-jeu-ducros-sur-tiktok-le-piege-du-coffret-de-noel/",
    "date": "2026-11-25T10:46:52+00:00",
    "summary": "ZATAZ retrace le faux jeu Ducros sur TikTok, du coffret d’épices de Noël au formulaire de carte bancaire.",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Recommandations de sécurisation des liaisons inter-sites (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/dur/CERTFR-2026-DUR-001/",
-   "date": "2026-11-25T00:00:00+00:00",
-   "summary": "Objet : Recommandations de sécurisation des liaisons inter-sites, à destination des clients de ces offres. Annexe : Liens et références Depuis plusieurs années, l’Agence nationale de la sécurité des systèmes…",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans les produits Mozilla (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1616/",
-   "date": "2026-11-25T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à…",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Vulnérabilité dans Microsoft Office (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1620/",
-   "date": "2026-11-25T00:00:00+00:00",
-   "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
    "theme": false
   }
  ]
