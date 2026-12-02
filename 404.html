@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Page introuvable | Aness Khenichil</title>
+    <title>404 · Aness Khenichil</title>
     <meta name="robots" content="noindex">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <script>
-        // Anciennes adresses de documents : redirection vers les nouvelles
         (function () {
+            // Anciennes adresses de documents : redirection vers les nouvelles
             var p = decodeURIComponent(location.pathname);
             var map = [
                 [/CV ANESS KHENICHIL/i, '/documents/CV-Aness-Khenichil.pdf'],
@@ -18,25 +18,46 @@
             for (var i = 0; i < map.length; i++) {
                 if (map[i][0].test(p)) { location.replace(map[i][1]); return; }
             }
+            // Langue du portfolio
+            var l = null;
+            try { l = localStorage.getItem('lang'); } catch (e) {}
+            if (l !== 'en' && l !== 'fr') l = (navigator.language || 'fr').slice(0, 2) === 'fr' ? 'fr' : 'en';
+            document.documentElement.lang = l;
+            document.documentElement.dataset.lang = l;
         })();
     </script>
     <style>
-        :root { color-scheme: dark light; }
-        body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; box-sizing: border-box;
-               font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; background: #0a0a0a; color: #e2e8f0; }
-        @media (prefers-color-scheme: light) { body { background: #f8fafc; color: #0f172a; } }
-        .code { font-size: 96px; font-weight: 800; color: #ff6b00; line-height: 1; }
-        p { color: #94a3b8; }
-        a { display: inline-block; margin-top: 12px; padding: 11px 20px; border: 2px solid #ff6b00; border-radius: 8px; color: #ff6b00; font-weight: 700; text-decoration: none; }
-        a:hover { background: #ff6b00; color: #fff; }
+        html[data-lang="fr"] [data-l="en"], html[data-lang="en"] [data-l="fr"] { display: none; }
+        body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; background: #07080a; color: #e8edf3; font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+        .term { width: min(620px, 100%); border-radius: 16px; border: 1px solid rgba(255, 255, 255, .12); background: #0b0d11; box-shadow: 0 30px 80px rgba(0, 0, 0, .5); overflow: hidden; }
+        .bar { display: flex; gap: 7px; padding: 12px 16px; border-bottom: 1px solid rgba(255, 255, 255, .08); }
+        .bar i { width: 12px; height: 12px; border-radius: 50%; background: #ff5f57; }
+        .bar i:nth-child(2) { background: #febc2e; }
+        .bar i:nth-child(3) { background: #28c840; }
+        pre { margin: 0; padding: 22px 22px 8px; font: 14px/1.7 'JetBrains Mono', ui-monospace, Consolas, monospace; white-space: pre-wrap; color: #d7dee8; }
+        .ps { color: #4ade80; }
+        .err { color: #ff6b6b; }
+        .big { display: block; font: 800 64px/1 Inter, system-ui, sans-serif; color: #ff6b00; margin: 6px 0 4px; }
+        .actions { display: flex; flex-wrap: wrap; gap: 10px; padding: 8px 22px 24px; }
+        a { display: inline-block; padding: 11px 18px; border-radius: 10px; font-weight: 700; font-size: 14px; text-decoration: none; }
+        a.primary { background: #ff6b00; color: #140a02; }
+        .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+        a.ghost { border: 1px solid rgba(255, 255, 255, .2); color: #e8edf3; }
+        a:hover { filter: brightness(1.1); }
     </style>
 </head>
 <body>
-    <main>
-        <div class="code">404</div>
-        <h1>Page introuvable</h1>
-        <p>Cette page n'existe pas ou a été déplacée.</p>
-        <a href="/">Retour au portfolio</a>
+    <main class="term">
+        <h1 class="sr-only"><span data-l="fr">Page introuvable</span><span data-l="en">Page not found</span></h1>
+        <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <pre><span class="ps">aness@portfolio:~$</span> cd <span id="path">/page</span>
+<span class="err" data-l="fr">bash: cd: aucun fichier ou dossier de ce type</span><span class="err" data-l="en">bash: cd: no such file or directory</span>
+<span class="big">404</span><span data-l="fr">Cette page n'existe pas ou a été déplacée.</span><span data-l="en">This page doesn't exist or has moved.</span></pre>
+        <div class="actions">
+            <a class="primary" href="/"><span data-l="fr">Retour au portfolio</span><span data-l="en">Back to portfolio</span></a>
+            <a class="ghost" href="/#realisations"><span data-l="fr">Voir les réalisations</span><span data-l="en">See achievements</span></a>
+        </div>
     </main>
+    <script>document.getElementById('path').textContent = location.pathname.slice(0, 60);</script>
 </body>
 </html>

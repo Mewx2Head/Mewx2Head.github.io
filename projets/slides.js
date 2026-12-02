@@ -1,9 +1,11 @@
 // Initialisation commune des présentations de projets
 (function () {
-    // Le bouton « Retour au portfolio » est inutile quand la page est ouverte dans la fenêtre d'aperçu du portfolio
-    if (window.self !== window.top) {
-        const back = document.querySelector('.back-link');
-        if (back) back.remove();
+    const root = document.documentElement;
+    const inFrame = window.self !== window.top;
+
+    // Dans la fenêtre d'aperçu du portfolio, la langue suit le portfolio : boutons inutiles
+    if (inFrame) {
+        document.querySelectorAll('.back-link, .lang-toggle').forEach(el => { el.hidden = true; el.style.display = 'none'; });
     }
 
     Reveal.initialize({
@@ -16,6 +18,20 @@
         center: true
     });
 
+    // Bouton FR / EN
+    const toggle = document.querySelector('.lang-toggle');
+    function setLang(l) {
+        root.lang = l;
+        root.dataset.lang = l;
+        try { localStorage.setItem('lang', l); } catch (e) {}
+        toggle.querySelector('.lang-sr').textContent = l === 'fr' ? 'Switch to English: ' : 'Passer en français : ';
+        Reveal.layout();
+    }
+    if (toggle) {
+        toggle.querySelector('.lang-sr').textContent = root.dataset.lang === 'fr' ? 'Switch to English: ' : 'Passer en français : ';
+        toggle.addEventListener('click', () => setLang(root.dataset.lang === 'fr' ? 'en' : 'fr'));
+    }
+
     // Clic sur une capture : affichage en grand
     const zoom = document.createElement('div');
     zoom.className = 'zoom';
@@ -27,11 +43,11 @@
         big.alt = img.alt;
         zoom.classList.add('open');
     }));
-    zoom.addEventListener('click', () => zoom.classList.remove('open'));
+    zoom.addEventListener('click', () => zoom.classList.toggle('open', false));
     document.addEventListener('keydown', e => {
         if (e.key === 'Escape' && zoom.classList.contains('open')) {
             e.stopPropagation();
-            zoom.classList.remove('open');
+            zoom.classList.toggle('open', false);
         }
     }, true);
 })();

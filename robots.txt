@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mewx2head.github.io/sitemap.xml

@@ -11,6 +11,7 @@ from openpyxl.styles import Alignment, Font
 
 DOCS = os.path.join(os.path.dirname(__file__), "..", "documents")
 XLSX = os.path.join(DOCS, "tableau-synthese-E5.xlsx")
+SITE = "https://mewx2head.github.io"  # adresse du portfolio (modifiée par scripts/domaine.py)
 wb = openpyxl.load_workbook(XLSX)
 ws = wb.active
 
@@ -70,6 +71,7 @@ from copy import copy
 for r in list(range(9, 19)) + list(range(20, 27)) + list(range(28, 35)):
     for c in "ABCDEFGH":
         ws[f"{c}{r}"].border = copy(ws[f"{c}9"].border)
+ws["A5"].value = f"Adresse URL du portfolio : {SITE}"
 ws.print_area = "A1:H34"
 wb.save(XLSX)
 subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", DOCS, XLSX],
