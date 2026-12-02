@@ -198,7 +198,7 @@ window.REALISATIONS = [
             fr: ['Développement du site en HTML, CSS et JavaScript', 'Version française et anglaise', 'Hébergement sur GitHub Pages, gestion des versions avec Git', 'Fil de veille RSS mis à jour automatiquement par GitHub Actions'],
             en: ['Website built with HTML, CSS and JavaScript', 'French and English versions', 'Hosted on GitHub Pages, version control with Git', 'Technology watch RSS feed updated automatically by GitHub Actions']
         },
-        links: [{ kind: 'ext', label: { fr: 'Code source', en: 'Source code' }, href: 'https://github.com/mewx2head/mewx2head.github.io' }]
+        links: [{ kind: 'ext', label: { fr: 'Code source', en: 'Source code' }, href: 'https://github.com/aness-khenichil/aness-khenichil.github.io' }]
     },
     {
         slug: 'linkedin',

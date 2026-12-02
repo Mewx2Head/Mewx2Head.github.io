@@ -1,9 +1,10 @@
 """Change l'adresse du portfolio partout en une seule commande.
 
+L'adresse, le dépôt et le profil GitHub actuels sont lus dans index.html.
+
 Exemples :
-    python3 scripts/domaine.py aness-khenichil.github.io
-    python3 scripts/domaine.py anesskhenichil.fr --depot mewx2head/mewx2head.github.io
-    python3 scripts/domaine.py aness-khenichil.github.io --github aness-khenichil
+    python3 scripts/domaine.py anesskhenichil.fr
+    python3 scripts/domaine.py nouveau-nom.github.io --github nouveau-nom
 
 - remplace l'ancienne adresse dans toutes les pages, le CV, le README, le plan du site ;
 - met à jour le lien « code source » vers le dépôt GitHub ;
@@ -18,9 +19,13 @@ import subprocess
 import sys
 
 RACINE = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-ANCIEN_DOMAINE = 'mewx2head.github.io'
-ANCIEN_DEPOT = 'github.com/mewx2head/mewx2head.github.io'
-ANCIEN_PROFIL = 'github.com/mewx2head'
+
+# Valeurs actuelles, lues dans la page d'accueil
+_INDEX = open(os.path.join(RACINE, 'index.html'), encoding='utf-8').read()
+ANCIEN_DOMAINE = re.search(r'<link rel="canonical" href="https://([^/"]+)/">', _INDEX).group(1)
+ANCIEN_DEPOT = re.search(r'github\.com/[A-Za-z0-9-]+/[A-Za-z0-9._-]+', _INDEX).group(0)
+ANCIEN_COMPTE = re.search(r'https://github\.com/([A-Za-z0-9-]+)"', _INDEX).group(1)
+ANCIEN_PROFIL = 'github.com/' + ANCIEN_COMPTE
 EXTENSIONS = ('.html', '.js', '.css', '.py', '.md', '.xml', '.txt', '.yml')
 IGNORES = {'.git', 'node_modules', 'images'}
 
@@ -48,11 +53,15 @@ def main():
         depot = f"{domaine.split('.')[0]}/{domaine}"
 
     remplacements = []
+    if not depot and not domaine.endswith('.github.io'):
+        depot = ANCIEN_DEPOT.removeprefix('github.com/')  # nom de domaine personnel : le dépôt ne change pas
+    if domaine == ANCIEN_DOMAINE and not a.github:
+        sys.exit(f'Le site utilise déjà https://{domaine}')
     if depot:
         remplacements.append((ANCIEN_DEPOT, f'github.com/{depot}'))
     if a.github:
         remplacements.append((ANCIEN_PROFIL + '"', f'github.com/{a.github}"'))
-        remplacements.append(('<strong>GitHub</strong>mewx2head', f'<strong>GitHub</strong>{a.github}'))
+        remplacements.append((f'<strong>GitHub</strong>{ANCIEN_COMPTE}', f'<strong>GitHub</strong>{a.github}'))
     remplacements.append((ANCIEN_DOMAINE, domaine))
 
     modifies = 0

@@ -1,6 +1,6 @@
 # Portfolio BTS SIO SISR · Aness Khenichil
 
-Site : **https://mewx2head.github.io** · version anglaise : **https://mewx2head.github.io/?lang=en**
+Site : **https://aness-khenichil.github.io** · version anglaise : **https://aness-khenichil.github.io/?lang=en**
 
 Portfolio de l'épreuve E5 du BTS SIO (option SISR), en français et en anglais : compétences du Bloc 1, réalisations professionnelles avec fiches détaillées, tableau de synthèse, veille technologique avec fil RSS automatique, certifications et parcours.
 
@@ -48,10 +48,10 @@ node scripts/build_pdf.js
 
 ## Changer l'adresse du site
 
-Après avoir renommé le dépôt (ou acheté un nom de domaine), lancer par exemple :
+Après avoir acheté un nom de domaine (ou renommé le dépôt), lancer par exemple :
 
 ```bash
-python3 scripts/domaine.py aness-khenichil.github.io
+python3 scripts/domaine.py anesskhenichil.fr
 ```
 
 Le script remplace l'adresse dans toutes les pages, le CV, le tableau E5 et le plan du site, puis régénère les PDF.
