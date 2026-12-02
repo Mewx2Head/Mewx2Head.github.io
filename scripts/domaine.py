@@ -61,6 +61,7 @@ def main():
         remplacements.append((ANCIEN_DEPOT, f'github.com/{depot}'))
     if a.github:
         remplacements.append((ANCIEN_PROFIL + '"', f'github.com/{a.github}"'))
+        remplacements.append((ANCIEN_PROFIL + '<', f'github.com/{a.github}<'))
         remplacements.append((f'<strong>GitHub</strong>{ANCIEN_COMPTE}', f'<strong>GitHub</strong>{a.github}'))
     remplacements.append((ANCIEN_DOMAINE, domaine))
 
