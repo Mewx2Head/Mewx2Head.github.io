@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:56+00:00",
+ "updated": "2026-12-03T13:19+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -11,10 +11,210 @@
  "items": [
   {
    "source": "BleepingComputer",
-   "title": "Google upgrades Android security and scam protection features",
-   "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-   "date": "2026-12-02T08:54:02+00:00",
-   "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+   "title": "UK announces ransomware payment ban for public sector orgs",
+   "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+   "date": "2026-12-03T11:33:14+00:00",
+   "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+   "theme": true
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+   "date": "2026-12-03T10:20:08+00:00",
+   "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "date": "2026-12-03T09:08:34+00:00",
+   "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique",
+   "link": "https://www.it-connect.fr/nsa-post-quantique-ia-decouvertes-chiffrement/",
+   "date": "2026-12-03T08:21:51+00:00",
+   "summary": "Alertée par des découvertes de labos d'IA sur le chiffrement actuel, la NSA demande d'accélérer le passage au post-quantique. Voici ce qu'il faut savoir. Le post Chiffrement : alertée par des labos d’IA, la NSA demande…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+   "date": "2026-12-03T07:25:58+00:00",
+   "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Cyberattaque à la BRED : une fuite de données confirmée",
+   "link": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/",
+   "date": "2026-12-03T05:32:25+00:00",
+   "summary": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque. Aprés Binance, aprés…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée",
+   "link": "https://www.it-connect.fr/microsoft-store-fausses-applications-2fa-porte-derobee/",
+   "date": "2026-12-03T05:32:00+00:00",
+   "summary": "Velora Auth, Vespera Auth, 2FA Code Engine : ces applications 2FA du Microsoft Store cachaient une porte dérobée sous Windows. Voici ce qu'il faut savoir. Le post Microsoft Store : de fausses applications 2FA et IA…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "L’automatisation IT s’accélère, mais quid de la gouvernance ?",
+   "link": "https://www.lemagit.fr/conseil/Lautomatisation-IT-saccelere-mais-quid-de-la-gouvernance",
+   "date": "2026-12-03T03:00:00+00:00",
+   "summary": "Une gouvernance efficace de l’automatisation IT concilie rapidité et contrôle, réduisant ainsi les risques et renforçant la responsabilité afin d’améliorer l’efficacité opérationnelle et de garantir la résilience de…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+   "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+   "date": "2026-12-02T22:32:39+00:00",
+   "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Mattel visé par une revendication de cyberextorsion",
+   "link": "https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/",
+   "date": "2026-12-02T21:23:06+00:00",
+   "summary": "n0n revendique des données de 29 salariés de Mattel. ZATAZ retrace les annonces et analyse 317 victimes de cyberextorsion.",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "date": "2026-12-02T21:06:22+00:00",
+   "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "New TZRat Android malware silently livestreams victims’ screens",
+   "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+   "date": "2026-12-02T20:57:23+00:00",
+   "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "BDL, la vitrine d’extorsion de Silent Ransom Group",
+   "link": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/",
+   "date": "2026-12-02T20:43:11+00:00",
+   "summary": "Un site diffuse des centaines de fuites de données de Silent Ransom Group. ZATAZ décrypte 142 victimes et le calcul des 85 milliards d’euros de revenus.",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
+   "link": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
+   "date": "2026-12-02T20:27:58+00:00",
+   "summary": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post Shadow à l’arrêt depuis dimanche : une attaque attribuée à des…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "date": "2026-12-02T19:30:57+00:00",
+   "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Foxconn confirms security breach after hackers demand $15 million",
+   "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "date": "2026-12-02T19:28:48+00:00",
+   "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Paramount : des pirates pakistanais revendiquent un vol de données",
+   "link": "https://www.zataz.com/paramount-des-pirates-pakistanais-revendiquent-un-vol-de-donnees/",
+   "date": "2026-12-02T17:58:25+00:00",
+   "summary": "Des pirates pakistanais revendiquent le vol de 20 Go de données de Paramount et ciblent des entreprises françaises.",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Supermarchés : les pirates s’entraînent sur les frigos ?",
+   "link": "https://www.zataz.com/supermarches-les-pirates-sentrainent-sur-les-frigos/",
+   "date": "2026-12-02T17:48:38+00:00",
+   "summary": "Des pirates communiquent sur des équipements connectés des supermarchés. Faut-il craindre de nouveaux sabotages ?",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "NoName : débranchés de Telegram, les pirates rebondissent",
+   "link": "https://www.zataz.com/noname-debranches-de-telegram-les-pirates-rebondissent/",
+   "date": "2026-12-02T17:21:55+00:00",
+   "summary": "NoName perd ses canaux Telegram, réactive ses communications et accélère sa migration vers des réseaux décentralisés.",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Loyer de décembre, le piège du faux RIB",
+   "link": "https://www.zataz.com/loyer-de-decembre-le-piege-du-faux-rib/",
+   "date": "2026-12-02T17:00:31+00:00",
+   "summary": "Un faux service comptable redirige des locataires et transmet un RIB pirate pour détourner leur loyer.",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "Iran : le Basij mise sur l’IA pour cartographier les quartiers",
+   "link": "https://www.zataz.com/iran-le-basij-mise-sur-lia-pour-cartographier-les-quartiers/",
+   "date": "2026-12-02T16:35:10+00:00",
+   "summary": "En Iran, le Basij mise sur l’IA et les mosquées pour organiser l’aide locale. Qui pourra consulter les données ?",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Ransomware : n0n, cette nouvelle enseigne prolifique à qui très peu disent oui",
+   "link": "https://www.lemagit.fr/actualites/366655639/Ransomware-n0n-cette-nouvelle-enseigne-prolifique-a-tres-peu-disent-oui",
+   "date": "2026-12-02T12:58:00+00:00",
+   "summary": "L’enseigne de rançongiciel « n0n » est suivie depuis le mois de septembre. Depuis son apparition, elle a déjà revendiqué quelque 340 victimes, avec une pointe à rien de moins que 180 en novembre.",
+   "theme": true
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Chiffrement vs IA : l’annonce d’Anthropic qui fait pschitt",
+   "link": "https://www.lemagit.fr/actualites/366655673/Chiffrement-vs-IA-lannonce-dAnthropic-qui-fait-pschitt",
+   "date": "2026-12-02T12:31:00+00:00",
+   "summary": "Pendant plusieurs jours, la rumeur a couru au sujet d’une annonce fracassante à venir pour la cryptographie. Que nenni, un modèle d’Anthropic a trouvé une faiblesse essentiellement théorique concernant la QPC.",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
+   "link": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
+   "date": "2026-12-02T12:26:47+00:00",
+   "summary": "USB2Shell (CVE-2026-98232) : une faille du noyau Linux 6.5+ permet à un périphérique USB piégé d'obtenir un accès root, même sur une machine verrouillée. Le post USB2Shell (CVE-2026-98232) : une clé USB piégée suffit…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Amazon Ergo : le géant du e-commerce revient dans la course au LLM",
+   "link": "https://www.lemagit.fr/actualites/366655369/Amazon-Ergo-le-geant-du-e-commerce-revient-dans-la-course-au-LLM",
+   "date": "2026-12-02T11:49:00+00:00",
+   "summary": "Si Amazon ne fait pas mieux qu’OpenAI et Anthropic, à la manière de Microsoft, il entend proposer des modèles de son cru, suffisamment performants et ouverts pour ses besoins et ceux de ses clients. Reste qu’au vu de sa…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Cloud de confiance : ServiceNow rejoint SAP et OpenText sur S3NS",
+   "link": "https://www.lemagit.fr/actualites/366655617/Cloud-de-confiance-ServiceNow-rejoint-SAP-et-OpenText-sur-S3NS",
+   "date": "2026-12-02T11:12:00+00:00",
+   "summary": "Thales gérera l’offre sur son infrastructure SecNumCloud. Pour ServiceNow, il s’agit d’une continuité logique de son approche mixte – cloud et on prem – et de ses partenariats souverains en Allemagne.",
    "theme": false
   },
   {
@@ -50,43 +250,27 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "date": "2026-12-01T21:59:05+00:00",
-   "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+   "source": "LeMagIT",
+   "title": "Harnais IA : chez AWS, Kiro passe en mode collaboratif",
+   "link": "https://www.lemagit.fr/actualites/366655483/Harnais-IA-chez-AWS-Kiro-passe-en-mode-collaboratif",
+   "date": "2026-12-02T06:37:00+00:00",
+   "summary": "AWS veut prouver que son harnais IA est aussi bon, voire meilleur que ceux d’OpenAI, d’Anthropic et de GitHub. À l’instar des solutions concurrentes, le fournisseur cloud mise sur l’aspect collaboratif, entre agents IA,…",
+   "theme": false
+  },
+  {
+   "source": "LeMagIT",
+   "title": "AWS lance Amplify pour passer du code à l’application en moins d’une minute",
+   "link": "https://www.lemagit.fr/actualites/366655481/AWS-lance-Amplify-pour-passer-du-code-a-lapplication-en-moins-dune-minute",
+   "date": "2026-12-02T01:45:00+00:00",
+   "summary": "Destiné aux développeurs en herbe qui programment désormais de véritables applications grâce à l’IA, ce service automatise la transformation d’un code en application disponible sur Internet, sans rien avoir à configurer.",
    "theme": false
   },
   {
    "source": "LeMagIT",
    "title": "Processeurs : comment l’Epyc 9006 bat tous les records de densité de calcul",
    "link": "https://www.lemagit.fr/actualites/366655607/Processeurs-comment-lEpyc-9006-bat-tous-les-records-de-densite-de-calcul",
-   "date": "2026-12-01T21:23:00+00:00",
+   "date": "2026-12-02T01:30:00+00:00",
    "summary": "Même s’ils existent avec deux versions des cœurs de calcul, les derniers processeurs d’AMD se veulent dans tous les cas conçus à la fois pour la performance et la consommation limitée de l’énergie. Cette prouesse tient…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "AWS lance Amplify pour passer du code à l'application en moins d'une minute",
-   "link": "https://www.lemagit.fr/actualites/366655481/AWS-lance-Amplify-pour-passer-du-code-a-lapplication-en-moins-dune-minute",
-   "date": "2026-12-01T21:19:00+00:00",
-   "summary": "Destiné aux développeurs en herbe qui programment désormais de véritables applications grâce à l’IA, ce service automatise la transformation d’un code en application disponible sur Internet, sans rien avoir à configurer.",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-   "date": "2026-12-01T20:35:25+00:00",
-   "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "UK probes suspected AI-powered cyberattack on pensions department",
-   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-   "date": "2026-12-01T19:59:41+00:00",
-   "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
    "theme": false
   },
   {
@@ -95,70 +279,6 @@
    "link": "https://www.it-connect.fr/kyber-galaxy-nvidia-spacex-data-center-orbite/",
    "date": "2026-12-01T19:56:00+00:00",
    "summary": "Nvidia a dévoilé Kyber Galaxy, un rack Vera Rubin NVL72 conçu avec SpaceX pour des data centers en orbite alimentés au solaire. Un projet fou. Le post Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Google fait marche arrière : votre historique ne servira plus forcément à entraîner son IA",
-   "link": "https://www.it-connect.fr/google-historique-recherche-entrainement-ia/",
-   "date": "2026-12-01T18:56:52+00:00",
-   "summary": "Google va permettre de garder l'historique des services de recherche tout en refusant que votre activité serve à entraîner son IA. Voici ce qu'il faut savoir. Le post Google fait marche arrière : votre historique ne…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "AppControl 2.0 : j’ai testé la nouvelle version du remplaçant du Gestionnaire des tâches de Windows",
-   "link": "https://www.it-connect.fr/appcontrol-2-0-test-nouveautes/",
-   "date": "2026-12-01T18:29:03+00:00",
-   "summary": "AppControl 2.0 est disponible : surveillance réseau gratuite, éditions Pro et Pro+, fonction Connect. Je vous présente les nouveautés dans cette vidéo. Le post AppControl 2.0 : j’ai testé la nouvelle version du…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Canada says AI-driven attack breached its export permit system",
-   "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "date": "2026-12-01T18:07:57+00:00",
-   "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-   "date": "2026-12-01T17:50:15+00:00",
-   "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-   "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-   "date": "2026-12-01T16:10:33+00:00",
-   "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Hetzner Inference API : des modèles d’IA open-weight hébergés en Europe, facturés au token",
-   "link": "https://www.it-connect.fr/hetzner-inference-api-ia-europe/",
-   "date": "2026-12-01T15:18:00+00:00",
-   "summary": "Hetzner lance son Inference API : des modèles open-weight comme GLM 5.3, hébergés en Europe, compatibles OpenAI et facturés au token. Voici l'essentiel. Le post Hetzner Inference API : des modèles d’IA open-weight…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Why the Service Desk Must Rethink Identity Verification",
-   "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-   "date": "2026-12-01T15:01:11+00:00",
-   "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic",
-   "link": "https://www.it-connect.fr/tor-browser-faille-adresse-ip-cve-2026-92027/",
-   "date": "2026-12-01T14:40:24+00:00",
-   "summary": "Deux failles enchaînées dans Tor Browser permettaient à un site piégé de révéler votre adresse IP en un seul clic. Voici l'essentiel à retenir. Le post Tor Browser : deux failles enchaînées pouvaient révéler votre…",
    "theme": false
   },
   {
@@ -178,102 +298,6 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-   "date": "2026-12-01T11:56:28+00:00",
-   "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
-   "theme": true
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Le cloud privé de Free Pro obtient la qualification SecNumCloud 3.2",
-   "link": "https://www.lemagit.fr/actualites/366655431/Le-cloud-prive-de-Free-Pro-obtient-la-qualification-SecNumCloud-32",
-   "date": "2026-12-01T11:46:00+00:00",
-   "summary": "La filiale B2B d’iliad décroche le visa de l’ANSSI pour Dedicated Secure Cloud. Elle vise notamment les administrations, la santé et les grandes entreprises.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "RPA ou agent IA ? Quelle technologie choisir pour automatiser quelle tâche ?",
-   "link": "https://www.lemagit.fr/conseil/RPA-ou-agent-IA-Quelle-technologie-choisir-pour-automatiser-quelle-tache",
-   "date": "2026-12-01T11:03:00+00:00",
-   "summary": "La plupart des processus n’ont pas besoin d’un système qui décide seul de sa prochaine action. Ils ont besoin d’un enchaînement fiable, auditable et bon marché, avance le Responsable Centre de Compétences RPA/IA…",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Des pirates auraient modifié du code source SAP : que faire pour se protéger ?",
-   "link": "https://www.lemagit.fr/actualites/366655548/Des-pirates-auraient-modifie-du-code-source-SAP-que-faire-pour-se-proteger",
-   "date": "2026-12-01T09:28:00+00:00",
-   "summary": "Des attaquants auraient réussi à accéder à l’environnement GitHub de SAP. Le spécialiste de la cybersécurité Onapsis collabore avec l’éditeur et détaille les précautions à prendre côté clients.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "La vague de l’AI agentique offensive s’étend",
-   "link": "https://www.lemagit.fr/actualites/366655605/La-vague-de-lAI-agentique-offensive-setend",
-   "date": "2026-12-01T05:51:00+00:00",
-   "summary": "Apparue en Asie courant septembre, la vague de cyberattaques impliquant des frameworks offensifs agentiques comme Artex s’étend inexorablement. Mais la situation n’est pas désespérée.",
-   "theme": false
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Dépenses IT en Europe : Gartner prédit un léger affaiblissement de la croissance en 2027",
-   "link": "https://www.lemagit.fr/actualites/366655632/Depenses-IT-en-Europe-Gartner-predit-un-leger-affaiblissement-de-la-croissance-en-2027",
-   "date": "2026-12-01T02:00:00+00:00",
-   "summary": "Le cabinet d’analystes IT s’attend à ce que les dépenses IT en Europe atteignent 1 570 milliards de dollars en 2027 grâce aux data centers et l’IA. La croissance anticipée est toutefois plus faible qu’en 2026 alors que…",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
-   "link": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/",
-   "date": "2026-11-30T19:43:35+00:00",
-   "summary": "Un pirate informatique vend des accès Fortinet et revendique plusieurs intrusions, dont deux entreprises françaises.",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Cyberattaque en Tchéquie : trois services publics suspendus",
-   "link": "https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/",
-   "date": "2026-11-30T19:07:09+00:00",
-   "summary": "Cyberattaque : trois services publics suspendus et une mystérieuse revendication signée Gothic Panda.",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "CHU de Bordeaux : le pirate diffuse les données volées",
-   "link": "https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/",
-   "date": "2026-11-30T18:39:56+00:00",
-   "summary": "ScarlettGroup annonce la divulgation des données dérobées au CHU de Bordeaux. Le pirate revendique près de quatre millions de fiches patients et conteste le bilan officiel. La cyberattaque contre le Centre hospitalier…",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Cyberattaque à la DSAC, fuite de données de paiement",
-   "link": "https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/",
-   "date": "2026-11-30T18:20:08+00:00",
-   "summary": "Cyberattaque du portail DSAC en novembre 2026. Des données d’usagers, de commandes et de cartes partielles ont fuité.",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Alabama, le portail des retraites coupé par précaution",
-   "link": "https://www.zataz.com/alabama-le-portail-des-retraites-coupe-par-precaution/",
-   "date": "2026-11-30T18:00:12+00:00",
-   "summary": "Après une tentative de cyberattaque, le régime de retraite suspend son portail et alerte ses affiliés.",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Identité numérique : l’atelier ZATAZ avec 3 600 élèves",
-   "link": "https://www.zataz.com/identite-numerique-latelier-zataz-avec-3-600-eleves/",
-   "date": "2026-11-30T17:39:36+00:00",
-   "summary": "Un cadeau dans un jeu vidéo, une vidéo virale, un compte piraté. Avec plus de 3 600 élèves, ZATAZ a travaillé sur les décisions qui changent la suite. Du 14 septembre au 27 novembre 2026, j’ai rencontré un peu plus de 3…",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "Ransomware : un affidé Rhysida s’est également mis à l’IA",
    "link": "https://www.lemagit.fr/actualites/366655545/Ransomware-un-affide-Rhysida-sest-egalement-mis-a-lIA",
@@ -287,14 +311,6 @@
    "link": "https://www.lemagit.fr/actualites/366655567/Quand-la-cyberattaque-commence-dans-les-systemes-industriels",
    "date": "2026-11-30T12:40:00+00:00",
    "summary": "Un cybercriminel associé à l’enseigne de ransomware Booba Project a commencé par s’infiltrer dans le réseau de contrôle de l’eau d’une ville, avant de remonter à ses systèmes d’information.",
-   "theme": true
-  },
-  {
-   "source": "LeMagIT",
-   "title": "Windows Server 2028 mettra l’accent sur la résilience, l’IA et la sécurité",
-   "link": "https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite",
-   "date": "2026-11-30T02:30:00+00:00",
-   "summary": "Microsoft vient d’officialiser les préversions de son futur système pour serveurs. Parmi les premières améliorations notables, on note des fonctions de stockage et restauration plus riches, l’intégration d’Azure…",
    "theme": true
   },
   {
@@ -323,58 +339,42 @@
   },
   {
    "source": "CERT-FR",
-   "title": "Vulnérabilité dans Drupal (26 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
-   "date": "2026-11-26T00:00:00+00:00",
-   "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité. Drupal indique que la vulnérabilité CVE-2026-136716 est activement exploitée.",
+   "title": "Multiples vulnérabilités dans FreeRADIUS (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
+   "date": "2026-11-27T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans FreeRADIUS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte…",
    "theme": false
   },
   {
    "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans les produits Tenable (26 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1625/",
-   "date": "2026-11-26T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Tenable. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une injection SQL (SQLi) et un…",
+   "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1639/",
+   "date": "2026-11-27T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges…",
    "theme": false
   },
   {
    "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans les produits NetApp (26 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1626/",
-   "date": "2026-11-26T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits NetApp. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et…",
+   "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/",
+   "date": "2026-11-27T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et…",
    "theme": false
   },
   {
    "source": "CERT-FR",
-   "title": "Vulnérabilité dans Mattermost Server (26 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/",
-   "date": "2026-11-26T00:00:00+00:00",
-   "summary": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "title": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
+   "date": "2026-11-27T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Synology DSM et DSM Enterprise. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
    "theme": false
   },
   {
    "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans GitLab (26 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/",
-   "date": "2026-11-26T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la…",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Skimming en Alsace, des cartes bancaires piégées à la pompe",
-   "link": "https://www.zataz.com/skimming-en-alsace-des-cartes-bancaires-piegees-a-la-pompe/",
-   "date": "2026-11-25T11:40:44+00:00",
-   "summary": "Skimming ? En Alsace, des retraits de 500 à 1 000 euros après un plein alertent les gendarmes. Comment réagir face à la fraude.",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "Faux jeu Ducros sur TikTok, le piège du coffret de Noël",
-   "link": "https://www.zataz.com/faux-jeu-ducros-sur-tiktok-le-piege-du-coffret-de-noel/",
-   "date": "2026-11-25T10:46:52+00:00",
-   "summary": "ZATAZ retrace le faux jeu Ducros sur TikTok, du coffret d’épices de Noël au formulaire de carte bancaire.",
+   "title": "Multiples vulnérabilités dans MongoDB (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1633/",
+   "date": "2026-11-27T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la…",
    "theme": false
   }
  ]
