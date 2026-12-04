@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:19+00:00",
+ "updated": "2026-12-04T09:09+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -11,6 +11,118 @@
  "items": [
   {
    "source": "BleepingComputer",
+   "title": "Woolworths discloses data breach affecting 14 million Australians",
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "date": "2026-12-04T08:38:40+00:00",
+   "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "date": "2026-12-04T07:37:14+00:00",
+   "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs",
+   "link": "https://www.it-connect.fr/peertube-9-0-multi-noeuds-nouveautes/",
+   "date": "2026-12-04T06:29:00+00:00",
+   "summary": "PeerTube 9.0 est disponible : la plateforme vidéo libre de Framasoft peut désormais répartir une partie de sa charge sur plusieurs nœuds. Le post PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Proxmox Datacenter Manager 1.2 : dossiers, actions groupées, consoles… Découvrez les nouveautés !",
+   "link": "https://www.it-connect.fr/proxmox-datacenter-manager-1-2-nouveautes/",
+   "date": "2026-12-04T05:54:21+00:00",
+   "summary": "Disponible depuis le 2 décembre 2026, Proxmox Datacenter Manager (PDM) 1.2 range les serveurs distants en dossiers et délègue les accès par dossier. Le post Proxmox Datacenter Manager 1.2 : dossiers, actions groupées,…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "date": "2026-12-04T01:08:48+00:00",
+   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+   "date": "2026-12-03T22:14:03+00:00",
+   "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "American Bar Association battles AI-powered cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "date": "2026-12-03T21:39:06+00:00",
+   "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+   "date": "2026-12-03T21:04:26+00:00",
+   "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "date": "2026-12-03T19:21:39+00:00",
+   "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC",
+   "link": "https://www.it-connect.fr/tuto-phonebox-transformer-un-appareil-android-en-dashboard-tactile-pc/",
+   "date": "2026-12-03T17:00:00+00:00",
+   "summary": "Grâce à PhoneBox, créez votre alternative au Stream Deck ou au Xeneon Edge avec une tablette ou un smartphone Android piloté par Linux, Windows ou macOS. Le post PhoneBox : transformer un vieux smartphone Android en…",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs",
+   "link": "https://www.it-connect.fr/pcloud-pass-coffres-forts-chiffres-pirates/",
+   "date": "2026-12-03T15:33:37+00:00",
+   "summary": "pCloud reconnaît que les pirates ont pu accéder à une copie chiffrée des coffres-forts de pCloud Pass. Risques et mesures à prendre : voici l'essentiel. Le post pCloud Pass : les pirates ont bien accédé aux…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+   "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+   "date": "2026-12-03T15:01:11+00:00",
+   "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "date": "2026-12-03T14:14:17+00:00",
+   "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+   "theme": true
+  },
+  {
+   "source": "LeMagIT",
+   "title": "Monétisation des agents IA et des serveurs MCP : Salesforce serre la vis",
+   "link": "https://www.lemagit.fr/actualites/366655642/Monetisation-des-agents-IA-et-des-serveurs-MCP-Salesforce-serre-la-vis",
+   "date": "2026-12-03T13:02:00+00:00",
+   "summary": "Dans son modèle tarifaire, Salesforce identifie désormais deux types d’agents IA, ceux des métiers et ceux des entreprises. Ces derniers, plus autonomes, consommeront des crédits flex lorsqu’ils utilisent le serveur MCP…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
    "title": "UK announces ransomware payment ban for public sector orgs",
    "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
    "date": "2026-12-03T11:33:14+00:00",
@@ -18,19 +130,11 @@
    "theme": true
   },
   {
-   "source": "BleepingComputer",
-   "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-   "date": "2026-12-03T10:20:08+00:00",
-   "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-   "date": "2026-12-03T09:08:34+00:00",
-   "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+   "source": "LeMagIT",
+   "title": "AWS dope ses services à DuckDB pour accélérer les requêtes IA",
+   "link": "https://www.lemagit.fr/actualites/366655732/AWS-dope-ses-services-a-DuckDB-pour-accelerer-les-requetes-IA",
+   "date": "2026-12-03T11:21:00+00:00",
+   "summary": "Optimisé à l’extrême, que ce soit dans ses fonctions réduites à l’essentiel, comme dans son code conçu pour tirer parti des particularités de chaque processeur, ce nouveau moteur de requêtes devrait équiper tous les…",
    "theme": false
   },
   {
@@ -39,14 +143,6 @@
    "link": "https://www.it-connect.fr/nsa-post-quantique-ia-decouvertes-chiffrement/",
    "date": "2026-12-03T08:21:51+00:00",
    "summary": "Alertée par des découvertes de labos d'IA sur le chiffrement actuel, la NSA demande d'accélérer le passage au post-quantique. Voici ce qu'il faut savoir. Le post Chiffrement : alertée par des labos d’IA, la NSA demande…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-   "date": "2026-12-03T07:25:58+00:00",
-   "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
    "theme": false
   },
   {
@@ -74,35 +170,11 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-   "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-   "date": "2026-12-02T22:32:39+00:00",
-   "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-   "theme": false
-  },
-  {
    "source": "Zataz",
    "title": "Mattel visé par une revendication de cyberextorsion",
    "link": "https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/",
    "date": "2026-12-02T21:23:06+00:00",
    "summary": "n0n revendique des données de 29 salariés de Mattel. ZATAZ retrace les annonces et analyse 317 victimes de cyberextorsion.",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-   "date": "2026-12-02T21:06:22+00:00",
-   "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "New TZRat Android malware silently livestreams victims’ screens",
-   "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-   "date": "2026-12-02T20:57:23+00:00",
-   "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
    "theme": false
   },
   {
@@ -119,22 +191,6 @@
    "link": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
    "date": "2026-12-02T20:27:58+00:00",
    "summary": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post Shadow à l’arrêt depuis dimanche : une attaque attribuée à des…",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-   "date": "2026-12-02T19:30:57+00:00",
-   "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
-   "theme": false
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Foxconn confirms security breach after hackers demand $15 million",
-   "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-   "date": "2026-12-02T19:28:48+00:00",
-   "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
    "theme": false
   },
   {
@@ -219,35 +275,11 @@
   },
   {
    "source": "IT-Connect",
-   "title": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
-   "link": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
-   "date": "2026-12-02T08:54:00+00:00",
-   "summary": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post Fuite de données ARTE : 577 000 adresses e-mail exposées,…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Sync-in 2.7 : l’envoi par blocs règle le problème des gros fichiers derrière un reverse proxy ou Cloudflare",
-   "link": "https://www.it-connect.fr/sync-in-2-7-envoi-par-blocs/",
-   "date": "2026-12-02T08:23:20+00:00",
-   "summary": "Sync-in 2.7 découpe les gros fichiers en blocs pour passer sous la limite des reverse proxy et de Cloudflare, et corrige trois failles : voici l'essentiel. Le post Sync-in 2.7 : l’envoi par blocs règle le problème des…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
    "title": "WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés",
    "link": "https://www.it-connect.fr/wapt-2-7-nouveautes-rbac-entra-id-proxycache/",
    "date": "2026-12-02T08:00:00+00:00",
    "summary": "Tranquil IT a publié WAPT 2.7 : console revue, rôles RBAC, connexion Entra ID et ProxyCache. Voici l'essentiel à savoir à propos de ces nouveautés. Le post WAPT 2.7 : du ProxyCache à la prise en charge du RBAC,…",
    "theme": true
-  },
-  {
-   "source": "IT-Connect",
-   "title": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
-   "link": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/",
-   "date": "2026-12-02T06:38:39+00:00",
-   "summary": "NFS2ROOT (CVE-2026-99362) : une faille dans le serveur NFS du noyau Linux permet de devenir root à distance, sans authentification. Voici ce qu'il faut savoir. Le post NFS2ROOT (CVE-2026-99362) : cette faille du noyau…",
-   "theme": false
   },
   {
    "source": "LeMagIT",
@@ -266,35 +298,19 @@
    "theme": false
   },
   {
-   "source": "LeMagIT",
-   "title": "Processeurs : comment l’Epyc 9006 bat tous les records de densité de calcul",
-   "link": "https://www.lemagit.fr/actualites/366655607/Processeurs-comment-lEpyc-9006-bat-tous-les-records-de-densite-de-calcul",
-   "date": "2026-12-02T01:30:00+00:00",
-   "summary": "Même s’ils existent avec deux versions des cœurs de calcul, les derniers processeurs d’AMD se veulent dans tous les cas conçus à la fois pour la performance et la consommation limitée de l’énergie. Cette prouesse tient…",
+   "source": "CERT-FR",
+   "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+   "date": "2026-12-01T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
    "theme": false
   },
   {
-   "source": "IT-Connect",
-   "title": "Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72 GPU en orbite en 2027",
-   "link": "https://www.it-connect.fr/kyber-galaxy-nvidia-spacex-data-center-orbite/",
-   "date": "2026-12-01T19:56:00+00:00",
-   "summary": "Nvidia a dévoilé Kyber Galaxy, un rack Vera Rubin NVL72 conçu avec SpaceX pour des data centers en orbite alimentés au solaire. Un projet fou. Le post Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "Fin du SMS et des questions secrètes dans Entra ID : comment préparer le SSPR avant 2027 ?",
-   "link": "https://www.it-connect.fr/entra-id-fin-sms-questions-securite-sspr/",
-   "date": "2026-12-01T13:40:02+00:00",
-   "summary": "Microsoft retire le SMS et les questions de sécurité d'Entra ID en 2027, et une passkey ne suffit pas pour le SSPR. Voici comment préparer vos utilisateurs. Le post Fin du SMS et des questions secrètes dans Entra ID :…",
-   "theme": true
-  },
-  {
-   "source": "LeMagIT",
-   "title": "API : WSO2 devient Choreo Labs et se concentre sur l’IA agentique",
-   "link": "https://www.lemagit.fr/actualites/366655606/API-WSO2-devient-Choreo-Labs-et-se-concentre-sur-lIA-agentique",
-   "date": "2026-12-01T12:08:00+00:00",
-   "summary": "Si l’éditeur d’origine sri lankaise change de nom, c’est pour mieux signifier la révision de sa stratégie commerciale et le développement de ses capacités d’IA. Reste que tous les spécialistes de la gestion d’API sont…",
+   "source": "CERT-FR",
+   "title": "Vulnérabilité dans Samba (01 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+   "date": "2026-12-01T00:00:00+00:00",
+   "summary": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
    "theme": false
   },
   {
@@ -315,66 +331,50 @@
   },
   {
    "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité…",
+   "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+   "date": "2026-11-30T00:00:00+00:00",
+   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le…",
    "theme": false
   },
   {
    "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une…",
+   "title": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
+   "date": "2026-11-30T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des…",
    "theme": false
   },
   {
    "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans le noyau Linux de Debian (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1638/",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à…",
+   "title": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+   "date": "2026-11-30T00:00:00+00:00",
+   "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
    "theme": false
   },
   {
    "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans FreeRADIUS (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans FreeRADIUS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte…",
+   "title": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
+   "date": "2026-11-30T00:00:00+00:00",
+   "summary": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
    "theme": false
   },
   {
    "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1639/",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges…",
+   "title": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+   "date": "2026-11-30T00:00:00+00:00",
+   "summary": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
    "theme": false
   },
   {
    "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et…",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Synology DSM et DSM Enterprise. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "theme": false
-  },
-  {
-   "source": "CERT-FR",
-   "title": "Multiples vulnérabilités dans MongoDB (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1633/",
-   "date": "2026-11-27T00:00:00+00:00",
-   "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la…",
+   "title": "Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
+   "date": "2026-11-30T00:00:00+00:00",
+   "summary": "Une vulnérabilité a été découverte dans Kaspersky Container Security. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
    "theme": false
   }
  ]
