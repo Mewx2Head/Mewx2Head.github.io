@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:42+00:00",
+ "updated": "2026-12-05T14:16+00:00",
  "sources": [
   "BleepingComputer",
   "CERT-FR",
@@ -9,6 +9,38 @@
  ],
  "errors": [],
  "items": [
+  {
+   "source": "Zataz",
+   "title": "Opération Lotus, anatomie d’une fausse fuite de données",
+   "link": "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/",
+   "date": "2026-12-05T12:28:06+00:00",
+   "summary": "Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X.",
+   "theme": false
+  },
+  {
+   "source": "Zataz",
+   "title": "BrixHub, trois mises en examen pour des données volées",
+   "link": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/",
+   "date": "2026-12-05T08:56:13+00:00",
+   "summary": "Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing.",
+   "theme": false
+  },
+  {
+   "source": "IT-Connect",
+   "title": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
+   "link": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/",
+   "date": "2026-12-05T07:00:00+00:00",
+   "summary": "Microsoft explique pourquoi l'Explorateur de fichiers de Windows 11 se fige et dit avoir éliminé environ 80 % des causes de blocage. Voici l'essentiel à savoir. Le post Explorateur de fichiers lent sous Windows 11 :…",
+   "theme": false
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "date": "2026-12-04T21:56:42+00:00",
+   "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+   "theme": false
+  },
   {
    "source": "BleepingComputer",
    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
@@ -162,14 +194,6 @@
    "theme": false
   },
   {
-   "source": "BleepingComputer",
-   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "date": "2026-12-04T08:38:40+00:00",
-   "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-   "theme": false
-  },
-  {
    "source": "IT-Connect",
    "title": "PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs",
    "link": "https://www.it-connect.fr/peertube-9-0-multi-noeuds-nouveautes/",
@@ -199,14 +223,6 @@
    "link": "https://www.it-connect.fr/tuto-phonebox-transformer-un-appareil-android-en-dashboard-tactile-pc/",
    "date": "2026-12-03T17:00:00+00:00",
    "summary": "Grâce à PhoneBox, créez votre alternative au Stream Deck ou au Xeneon Edge avec une tablette ou un smartphone Android piloté par Linux, Windows ou macOS. Le post PhoneBox : transformer un vieux smartphone Android en…",
-   "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs",
-   "link": "https://www.it-connect.fr/pcloud-pass-coffres-forts-chiffres-pirates/",
-   "date": "2026-12-03T15:33:37+00:00",
-   "summary": "pCloud reconnaît que les pirates ont pu accéder à une copie chiffrée des coffres-forts de pCloud Pass. Risques et mesures à prendre : voici l'essentiel. Le post pCloud Pass : les pirates ont bien accédé aux…",
    "theme": false
   },
   {
@@ -250,22 +266,6 @@
    "theme": false
   },
   {
-   "source": "Zataz",
-   "title": "Mattel visé par une revendication de cyberextorsion",
-   "link": "https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/",
-   "date": "2026-12-02T21:23:06+00:00",
-   "summary": "n0n revendique des données de 29 salariés de Mattel. ZATAZ retrace les annonces et analyse 317 victimes de cyberextorsion.",
-   "theme": false
-  },
-  {
-   "source": "Zataz",
-   "title": "BDL, la vitrine d’extorsion de Silent Ransom Group",
-   "link": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/",
-   "date": "2026-12-02T20:43:11+00:00",
-   "summary": "Un site diffuse des centaines de fuites de données de Silent Ransom Group. ZATAZ décrypte 142 victimes et le calcul des 85 milliards d’euros de revenus.",
-   "theme": false
-  },
-  {
    "source": "LeMagIT",
    "title": "Ransomware : n0n, cette nouvelle enseigne prolifique à qui très peu disent oui",
    "link": "https://www.lemagit.fr/actualites/366655639/Ransomware-n0n-cette-nouvelle-enseigne-prolifique-a-tres-peu-disent-oui",
@@ -288,14 +288,6 @@
    "date": "2026-12-02T11:49:00+00:00",
    "summary": "Si Amazon ne fait pas mieux qu’OpenAI et Anthropic, à la manière de Microsoft, il entend proposer des modèles de son cru, suffisamment performants et ouverts pour ses besoins et ceux de ses clients. Reste qu’au vu de sa…",
    "theme": false
-  },
-  {
-   "source": "IT-Connect",
-   "title": "WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés",
-   "link": "https://www.it-connect.fr/wapt-2-7-nouveautes-rbac-entra-id-proxycache/",
-   "date": "2026-12-02T08:00:00+00:00",
-   "summary": "Tranquil IT a publié WAPT 2.7 : console revue, rôles RBAC, connexion Entra ID et ProxyCache. Voici l'essentiel à savoir à propos de ces nouveautés. Le post WAPT 2.7 : du ProxyCache à la prise en charge du RBAC,…",
-   "theme": true
   },
   {
    "source": "CERT-FR",
